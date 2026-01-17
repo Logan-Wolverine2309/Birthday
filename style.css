@@ -63,20 +63,23 @@ body {
     width: 100%;
     border-radius: 15px;
 }
-
 .photo-grid {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 images per row */
+    gap: 10px;                              /* spacing between images */
+    max-width: 100%;                        /* grid width adapts to window */
+    margin: 0 auto;                         /* center the grid */
+    padding: 10px;                           /* optional padding */
+    box-sizing: border-box;
 }
 
 .grid-img {
-    width: 140px;
-    height: 140px;
-    object-fit: cover;
-    border-radius: 12px;
+    width: 100%;
+    aspect-ratio: 1 / 1;   /* keeps each image square */
+    object-fit: cover;      /* image covers the box */
+    border-radius: 16px;    /* rounded corners */
 }
+
 
 /* Buttons */
 .next-btn,
