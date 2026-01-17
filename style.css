@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Slides */
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+/* Gift Box */
+.gift-box {
+    width: 140px;
+    height: 140px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.lid {
+    width: 140px;
+    height: 35px;
+    background: #ff7675;
+    border-radius: 8px 8px 0 0;
+}
+
+.box {
+    width: 140px;
+    height: 105px;
+    background: #d63031;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Titles */
+.main-title {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+/* Images */
+.photo-frame {
+    width: 260px;
+    margin: 20px auto;
+}
+
+.birthday-img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.photo-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.grid-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Buttons */
+.next-btn,
+.restart-btn {
+    margin-top: 20px;
+    padding: 10px 26px;
+    border: none;
+    border-radius: 25px;
+    background: #6c5ce7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    /* ✨ Smooth slide fade */
+.slide {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 🎁 Gift box bounce */
+.gift-box {
+    animation: bounce 1.6s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* 🎉 Confetti */
+.confetti-piece {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 10px;
+    opacity: 0.9;
+    animation: fall linear forwards;
+    z-index: 9999;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+}
+
+/* FINAL SLIDE TEXT ALIGN FIX */
+.final-slide {
+    text-align: center;
+}
+
+.final-letter {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;   /* ✅ NOT justify */
+}
+
+/* Mute Button */
+#muteBtn {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    font-size: 22px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+}

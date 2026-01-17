@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Surprise 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="muteBtn">🔊</button>
+
+<div class="container">
+
+    <!-- Slide 1 (ONLY GIFT BOX) -->
+    <div class="slide active">
+        <h1>Click the gift box!🎁 </h1>
+        <br/>
+        <button class="gift-box" onclick="nextSlide()">
+            <div class="lid"></div>
+            <div class="box"></div>
+        </button>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+        <h1 class="main-title">Happy Birthday Mota Bhai! 🎂🎉</h1>
+        <div class="photo-frame">
+            <img src="assets\audio\images\WhatsApp Image 2025-11-27 at 19.00.41.jpeg" class="birthday-img" alt="Birthday celebration">
+        </div>
+        <button class="next-btn" onclick="nextSlide()">Next ➜</button>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+        <h1>Your Best Moments 💖</h1>
+        <div class="photo-grid">
+            <img src="assets\audio\images\WhatsApp Image 2025-12-26 at 20.39.30.jpeg" class="grid-img" alt="Birthday memory 1">
+            <img src="assets\audio\images\WhatsApp Image 2026-01-01 at 22.04.25.jpeg" class="grid-img" alt="Birthday memory 2">
+            <img src="assets\audio\images\WhatsApp Image 2026-01-01 at 22.04.26.jpeg" class="grid-img" alt="Birthday memory 3">
+            <img src="assets\audio\images\WhatsApp Image 2026-01-05 at 09.01.09.jpeg" class="grid-img" alt="Birthday memory 4">
+        </div>
+        <button class="next-btn" onclick="nextSlide()">Next ➜</button>
+    </div>
+
+    <!-- Slide 4 (CENTERED TEXT FIXED) -->
+    <div class="slide final-slide">
+        <h2>I'm so lucky to know you 💌</h2>
+        <p class="final-letter">
+         <b> Happy birthday sonagachi r mal one my best friend my jigar ka rendi tumi rendi pod dey sudhu gandi 💞💖 🔥🔥😂😂pure pagolchoda dudher devi dudher shori dudh ee porompora ke egiye niye jawa rastay dekhi sob somoy 4 paye ghuris😅😂🔥🔥🐾🐾🐾🐾🐾🐱🐱🐈🐈🐱🐱🐾🐾🐶🐶🥞🥞🎂🎂🎂 🥰🥰🥰❤️❤️❤️😘😘😘😘😘😘😍😍😍😍😍💖💖😍😍
+Vlo thak sustho thak 
+Sabdhane thak 
+Pod bebsa aro bara 
+Figure banachhis jei karone lawra
+Tui aro vlo kore chos future customer ami ene debo  🥹😂
+Biye korle aste to parbo naa kina janinaa tobe jodi jai tahole bouni ami korte chai😋😋
+Ei vabei taka diye jaa 
+Return debo na r 
+Tr pod mari bole biye te jor koris na 
+O amr dara hoibe 
+Tui amr theke aro vlo bor pabi etai asa kori tar aro boro hbe dhon 
+But na dite pare tahole sujog pabo 😈🤜🤛
+Enjoy your special day ❤️❤️
+Once again Happy Birthday kutti ❤️❣️</b>
+        </p>
+        <button class="restart-btn" onclick="location.reload()">Restart</button>
+    </div>
+
+</div>
+
+<audio id="bg-music" src="assets\audio\happy-birthday-254480.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
